@@ -19,7 +19,6 @@
   "adBreakHeartbeatParams",
   "adPlacements",
   "adSlots",
-  "isAd",
   "playerAds"
  ],
  "pruneDepth": 3,
@@ -31,40 +30,9 @@
    "find": "\"adPlacements\"",
    "replace": "\"no_ads\"",
    "url": "/player"
-  },
-  {
-   "find": "/\"adPlacements.*?([A-Z]\"\\}|\"\\}{2,4})\\}\\],/",
-   "replace": "",
-   "url": "playlist\\?list=|\\/player(?:\\?.+)?$|watch\\?[tv]="
-  },
-  {
-   "find": "/\"adPlacements.*?(\"adSlots\"|\"adBreakHeartbeatParams\")/gms",
-   "replace": "$1",
-   "url": "\\/player(?:\\?.+)?$"
-  },
-  {
-   "find": "\"adPlacements\"",
-   "replace": "\"no_ads\"",
-   "url": "player\\?"
-  },
-  {
-   "find": "\"adSlots\"",
-   "replace": "\"no_ads\"",
-   "url": "player\\?"
-  },
-  {
-   "find": "\"adSlots\"",
-   "replace": "\"no_ads\"",
-   "url": "^\\W+$"
-  },
-  {
-   "find": "\"adSlots\"",
-   "replace": "\"no_ads\"",
-   "url": "/get_watch\\?"
   }
  ],
  "hideSelectors": [
-  "#toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)",
   "ad-slot-renderer",
   "ytm-ad-slot-renderer",
   "ytm-companion-ad-renderer",
@@ -90,11 +58,11 @@
   ".ad-interrupting"
  ],
  "extraScript": "",
- "version": 202611092217,
+ "version": 202612262145,
  "community": {
-  "pruneKeys": 4,
-  "hideSelectors": 1,
-  "textReplacements": 6,
-  "removeItemKeys": 1
+  "pruneKeys": 0,
+  "hideSelectors": 0,
+  "textReplacements": 0,
+  "removeItemKeys": 0
  }
 }
