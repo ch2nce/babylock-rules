@@ -64,7 +64,6 @@
   }
  ],
  "hideSelectors": [
-  "#toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)",
   "ad-slot-renderer",
   "ytm-ad-slot-renderer",
   "ytm-companion-ad-renderer",
@@ -90,10 +89,10 @@
   ".ad-interrupting"
  ],
  "extraScript": "",
- "version": 202612271308,
+ "version": 202612291954,
  "community": {
   "pruneKeys": 4,
-  "hideSelectors": 1,
+  "hideSelectors": 0,
   "textReplacements": 6,
   "removeItemKeys": 1
  }
